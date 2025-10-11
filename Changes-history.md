@@ -1,4 +1,3 @@
-Changes history
 
 v1.00.00
 > 2025-10-10
